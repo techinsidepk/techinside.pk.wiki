@@ -4,3 +4,11 @@ Welcome! If you're wanting to request or submit a presentation for Techinside.pk
 * Add Presentation Label
 * Attach presentation
 
+
+And if you want to have a chat with Techinside community:
+
+* Register for slack here www.techinside.pk by filling typeform.com form.
+* Wait for invite.
+* Download slack from www.slack.com
+* Login
+
