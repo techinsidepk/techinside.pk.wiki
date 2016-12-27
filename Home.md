@@ -2,7 +2,7 @@ Welcome! If you're wanting to request or submit a presentation for Techinside.pk
 
 * Create a Issue with title and text
 * Add Presentation Label
-* Upload presentation to dropbox or user any other free file hosting service
+* Upload presentation to dropbox or use any other free file hosting service
 * Send us link to #meetup channel in www.techinsidepk.slack.com
 
 
